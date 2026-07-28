@@ -1,0 +1,15 @@
+# Binaries
+bin/
+/api
+/seed
+
+# Test
+*.test
+*.out
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
